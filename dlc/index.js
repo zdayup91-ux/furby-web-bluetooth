@@ -99,7 +99,7 @@
         ]
     },
     { 
-        "file": "percycru.dlc", 
+        "file": "FURBSWAP.DLC", 
         "title": "personality switcher english",
         "buttons": [
             { "title": "Test for Cheap Thrills", "action": [75,0,3,7] }
