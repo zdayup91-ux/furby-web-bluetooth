@@ -1,9 +1,9 @@
 # FurBLE - Furby Web Bluetooth 
-My public project for testing dlc.
+My PRIVATE project for testing dlc. if u find. this, email me first is it safe.
 
 ## [Try it out](https://zdayup91-ux.github.io/furby-web-bluetooth/furble.html)  or read [our blog](https://www.contextis.com/blog/dont-feed-them-after-midnight-reverse-engineering-the-furby-connect)
 
-<img src="images/furby1.jpg" width="500">
+<img src="furby1.jpg" width="500">
 
 ### Working:
 - Connect to / disconnect from Furby
